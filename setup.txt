@@ -1,1 +1,1 @@
-Git is installed!
+Git installation successful!
